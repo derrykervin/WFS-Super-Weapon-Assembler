@@ -1,6 +1,6 @@
 # WFS Super Weapon Assembler 使用规范
 
-本文档不是项目介绍，而是 **WFS Super Weapon Assembler 的使用规范**。  
+本文档为 **WFS Super Weapon Assembler 使用规范**。  
 使用者应按照本文档完成：零件建模、部件合成、控制点动画、WAS 动画脚本编译、工程导出。
 
 ---
