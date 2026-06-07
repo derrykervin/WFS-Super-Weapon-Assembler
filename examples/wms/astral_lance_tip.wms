@@ -1,0 +1,14 @@
+# Astral Lance Tip WMS Example
+
+CREATE_CYLINDER radius=0.075 height=1.42 segments=48
+SCALE x=0.82 y=0.82 z=1.0
+ADD_RING position=-0.58 width=0.055 radius_add=0.028
+ADD_RING position=-0.28 width=0.035 radius_add=0.018
+ADD_RING position=0.00 width=0.060 radius_add=0.040
+ADD_RING position=0.28 width=0.035 radius_add=0.018
+ADD_RING position=0.58 width=0.055 radius_add=0.028
+TAPER top=0.86 bottom=1.04
+TWIST angle=10
+INSET_FACE index=0 factor=0.72
+NORMAL_EXTRUDE target=face:0 distance=0.10
+TURBO_SMOOTH target=all iterations=2 strength=0.10

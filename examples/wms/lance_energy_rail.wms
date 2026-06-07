@@ -1,0 +1,10 @@
+# Lance Energy Rail WMS Example
+
+CREATE_BOX width=0.018 height=0.018 depth=0.82
+SCALE x=0.55 y=0.55 z=1.0
+TAPER top=0.45 bottom=0.90
+BEND axis=x angle=6
+TWIST angle=-3
+INSET_FACE index=0 factor=0.62
+NORMAL_EXTRUDE target=face:0 distance=0.010
+TURBO_SMOOTH target=all iterations=1 strength=0.08

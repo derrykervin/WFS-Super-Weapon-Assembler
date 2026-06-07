@@ -1,0 +1,22 @@
+CLIP id=ANIM-WAS-002 name=TRANSFORM_SEALED_TO_ASTRAL_LANCE duration=0.90 from=STATE-00-SEALED to=STATE-02-LANCE
+
+GROUP name=LANCE_HEAD parts=ASTRAL_LANCE_TIP,LANCE_STABILIZER_FIN,LEFT_LANCE_ENERGY_RAIL,RIGHT_LANCE_ENERGY_RAIL
+
+GLOW target=ASTRAL_LANCE_TIP color=blue_violet intensity=0.40 time=0.00
+
+MOVE target=LANCE_HEAD from=[0,0,0.00] to=[0,0,0.28] start=0.08 duration=0.30 ease=easeOutBack
+
+ROTATE target=LANCE_HEAD axis=z angle=120 start=0.10 duration=0.24 ease=easeOutCubic
+
+ROTATE target=LANCE_STABILIZER_FIN axis=x angle=70 start=0.24 duration=0.18 ease=easeOutQuad
+
+SLIDE target=LEFT_LANCE_ENERGY_RAIL axis=x distance=-0.035 start=0.30 duration=0.20 ease=easeOutQuad
+SLIDE target=RIGHT_LANCE_ENERGY_RAIL axis=x distance=0.035 start=0.30 duration=0.20 ease=easeOutQuad
+
+ENERGY_RAIL target=LEFT_LANCE_ENERGY_RAIL,RIGHT_LANCE_ENERGY_RAIL color=blue_violet intensity=1.00 time=0.40
+
+GLOW target=ASTRAL_LANCE_TIP color=cyan_blue intensity=1.00 time=0.46
+
+RECOIL target=LANCE_HEAD axis=z distance=-0.015 start=0.52 duration=0.06 ease=easeOutQuad
+
+FORM_LOCK state=STATE-02-LANCE time=0.90
